@@ -119,7 +119,3 @@ Live URL: https://portfolio-sushit-portfolio.vercel.app/
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ---
-
-**Developed by Sushit Lal Pakrashy**
-
-GitHub: https://github.com/Sushit-prog
